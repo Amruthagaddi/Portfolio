@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Contact</title>
+    <meta name="description" content="Get in touch with me for projects and opportunities.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+
+<body>
+    <div class="bg-blob blob-center"></div>
+    <header>
+        <nav class="navbar">
+            <div class="container nav-container">
+                <a href="index.html" class="nav-logo">Amrutha</a>
+                <input type="checkbox" id="nav-toggle" class="mobile-menu-toggle">
+                <label for="nav-toggle" class="mobile-menu-btn"
+                    aria-label="Toggle navigation"><span></span><span></span><span></span></label>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section" style="min-height: 85vh; display: flex; align-items: center;" id="contact-section">
+            <div class="container animate-fade-in">
+                <div class="grid grid-cols-2 gap-8 items-start delay-100">
+                    <div>
+                        <h1 style="font-size: 3.5rem; line-height: 1;">Let's Talk.</h1>
+                        <p
+                            style="font-size: 1.125rem; max-width: 400px; margin-bottom: var(--space-6); margin-top: var(--space-4);">
+                            I'm currently available for freelance work and open to full-time opportunities. If you have
+                            a project that needs some creative magic, don't hesitate to reach out!
+                        </p>
+
+                        <div style="margin-bottom: var(--space-6);">
+                            <h3 style="margin-bottom: var(--space-2); font-size: 1.25rem;">Email</h3>
+                            <a href="mailto:hello@example.com"
+                                style="font-size: 1.125rem; color: var(--text-main); text-decoration: underline; text-decoration-color: var(--primary);">
+                                amruthagaddi94@gmail.com
+                            </a>
+                        </div>
+
+                        <div>
+                            <h3 style="margin-bottom: var(--space-2); font-size: 1.25rem;">Socials</h3>
+                            <div class="flex gap-4">
+                                <a href="https://github.com/Amruthagaddi" class="btn btn-outline"
+                                    style="padding: 0.5rem 1rem;">GitHub</a>
+                                <a href="https://www.linkedin.com/in/amrutha-2ab6a9280/" class="btn btn-outline"
+                                    style="padding: 0.5rem 1rem;">LinkedIn</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card delay-200">
+                        <form action="#" method="POST"
+                            onsubmit="event.preventDefault(); alert('Form submitted successfully! (Mocked)');">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Name</label>
+                                <input type="text" id="name" class="form-control" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" id="email" class="form-control" placeholder="john@example.com"
+                                    required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea id="message" class="form-control" placeholder="Tell me about your project..."
+                                    required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer container" style="margin-top: 0; border-top: none;">
+        <p>&copy; 2026 Amrutha. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | About Me</title>
+    <meta name="description"
+        content="Learn more about Amrutha, my background, skills, and experience as a Creative Developer.">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+
+<body>
+    <div class="bg-blob blob-center"></div>
+
+    <header>
+        <nav class="navbar">
+            <div class="container nav-container">
+                <a href="index.html" class="nav-logo" id="logo">Amrutha</a>
+
+                <input type="checkbox" id="nav-toggle" class="mobile-menu-toggle">
+                <label for="nav-toggle" class="mobile-menu-btn" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+
+                <ul class="nav-links" id="main-nav">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section" id="about-content">
+            <div class="container animate-fade-in">
+                <div class="text-center" style="margin-bottom: var(--space-8);">
+                    <h1>About Me</h1>
+                    <p>Get to know the person behind the code.</p>
+                </div>
+
+                <div class="grid grid-cols-2 gap-8 items-center delay-200">
+                    <div id="about-image-wrapper">
+                        <div style="width: 100%; aspect-ratio: 4/5; border-radius: 1rem; background: var(--gradient-primary); position: relative; overflow: hidden;"
+                            class="animate-float">
+                            <img src="image.jpeg" alt="Amrutha"
+                                style="position: absolute; inset: 2px; width: calc(100% - 4px); height: calc(100% - 4px); object-fit: cover; border-radius: calc(1rem - 2px); background: var(--bg-surface);">
+                        </div>
+                    </div>
+
+                    <div id="about-text">
+                        <h2>My Background</h2>
+                        <p>I started my journey in web development over 3 years ago, initially fascinated by the ability
+                            to bring ideas to life on the screen. Since then, I've honed my skills in both design and
+                            engineering to bridge the gap between aesthetics and functionality.</p>
+                        <p>Currently, I focus on building scalable web interfaces with a strong emphasis on user
+                            experience, performance, and modern design principles. I thrive in challenging environments
+                            and constantly push the boundaries of what's possible on the web.</p>
+
+                        <h3 style="margin-top: var(--space-6);">Core Skills</h3>
+                        <div class="flex flex-wrap gap-2" id="skills-list">
+                            <span class="badge">C++</span>
+                            <span class="badge">C</span>
+                            <span class="badge">Data Structures & Algorithms</span>
+                            <span class="badge">SQL</span>
+                            <span class="badge">Frontend Basics</span>
+                            <span class="badge">Backend & Databases</span>
+                            <span class="badge">HTML & CSS</span>
+                            <span class="badge">Problem Solving</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer container" id="page-footer">
+        <div class="footer-links">
+            <a href="#" aria-label="GitHub Profile">GitHub</a>
+            <a href="#" aria-label="LinkedIn Profile">LinkedIn</a>
+            <a href="#" aria-label="Twitter Profile">Twitter</a>
+        </div>
+        <p>&copy; 2026 Amrutha. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

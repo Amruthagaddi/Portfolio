@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Home</title>
+    <!-- Add SEO Meta Tags -->
+    <meta name="description" content="Personal portfolio of Amrutha, Creative Developer and Designer.">
+
+    <!-- Link Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+
+<body>
+    <div class="bg-blob blob-top-right"></div>
+    <div class="bg-blob blob-bottom-left"></div>
+
+    <header>
+        <nav class="navbar">
+            <div class="container nav-container">
+                <a href="index.html" class="nav-logo" id="logo">Amrutha</a>
+
+                <input type="checkbox" id="nav-toggle" class="mobile-menu-toggle">
+                <label for="nav-toggle" class="mobile-menu-btn" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+
+                <ul class="nav-links" id="main-nav">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section flex items-center justify-center" style="min-height: 85vh;" id="hero">
+            <div class="container text-center animate-fade-in">
+                <h2 class="delay-100" style="font-size: 1.5rem; color: var(--primary); margin-bottom: var(--space-2);">
+                    Hello, I'm</h2>
+                <h1 class="gradient-text delay-200">Amrutha</h1>
+                <p class="delay-300" style="max-width: 600px; margin: 0 auto var(--space-6); font-size: 1.125rem;">
+                    A passionate Creative Developer and Designer crafting beautiful, dynamic, and responsive web
+                    experiences.
+                </p>
+                <div class="flex flex-wrap items-center justify-center gap-4 delay-300">
+                    <a href="projects.html" class="btn btn-primary" id="cta-projects">View My Work</a>
+                    <a href="contact.html" class="btn btn-outline" id="cta-contact">Get In Touch</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer container" id="page-footer">
+        <div class="footer-links">
+            <!-- Using simple text for social links for static purity; typically these would be SVG icons -->
+            <a href="#" aria-label="GitHub Profile">GitHub</a>
+            <a href="#" aria-label="LinkedIn Profile">LinkedIn</a>
+            <a href="#" aria-label="Twitter Profile">Twitter</a>
+        </div>
+        <p>&copy; 2026 Amrutha. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
